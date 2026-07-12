@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#131C2B">
+  <title>StaffBook — Attendance, advances & WhatsApp salary slips for small businesses</title>
+  <meta name="description" content="StaffBook helps Indian workshops, factories, shops and contractors mark worker attendance in seconds, track advances (udhaar), and auto-send monthly salary slips on WhatsApp. No registers, no Excel, no month-end headache.">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="StaffBook — Attendance. Advances. Salary slips. Sorted.">
+  <meta property="og:description" content="Mark attendance in 10 seconds a day. StaffBook calculates everyone's salary and sends slips on WhatsApp.">
+  <meta property="og:site_name" content="StaffBook">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Favicon 🧾 -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A7%BE%3C/text%3E%3C/svg%3E">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/landing.css">
+</head>
+<body>
+  <!-- ============================= NAVBAR ============================= -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a class="brand" href="index.html" aria-label="StaffBook home">
+        <span class="brand__mark" aria-hidden="true">🧾</span>
+        <span class="brand__word">Staff<span class="brand__accent">Book</span></span>
+      </a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#features">Features</a>
+        <a href="#how">How it works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="app.html">Demo</a>
+      </nav>
+      <a class="btn btn--primary btn--pill nav__cta" href="app.html">Try live demo <span aria-hidden="true">→</span></a>
+      <button class="nav__burger" id="nav-burger" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav__mobile" id="nav-mobile">
+      <a href="#features">Features</a>
+      <a href="#how">How it works</a>
+      <a href="#pricing">Pricing</a>
+      <a href="app.html">Demo</a>
+      <a class="btn btn--primary btn--pill" href="app.html">Try live demo →</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============================= HERO ============================= -->
+    <section class="hero">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="hero__inner">
+        <div class="hero__copy">
+          <span class="hero__eyebrow">Made for Indian small businesses</span>
+          <h1 class="hero__title">
+            <span class="line">Attendance.</span>
+            <span class="line">Advances.</span>
+            <span class="line">Salary slips.</span>
+            <span class="line line--accent">Sorted.</span>
+          </h1>
+          <p class="hero__sub">
+            Mark attendance in 10 seconds a day. StaffBook calculates everyone's salary
+            and sends slips on WhatsApp — no registers, no Excel, no month-end headache.
+          </p>
+          <div class="hero__cta">
+            <a class="btn btn--primary btn--pill btn--lg" href="app.html">Try live demo <span aria-hidden="true">→</span></a>
+            <a class="btn btn--ghost btn--pill btn--lg" href="#slip">See a salary slip</a>
+          </div>
+          <div class="hero__trust">
+            <span class="hero__trust-dot" aria-hidden="true"></span>
+            No signup needed · works on the cheapest phone
+          </div>
+        </div>
+
+        <!-- Phone mockup -->
+        <div class="hero__visual" aria-hidden="true">
+          <div class="phone" id="phone">
+            <div class="phone__notch"></div>
+            <div class="phone__screen">
+              <div class="pscreen-head">
+                <span class="pscreen-title">Today · attendance</span>
+                <span class="pscreen-stat mono">14/16 ✓</span>
+              </div>
+              <div class="prow">
+                <span class="pav" style="--h:24">RP</span>
+                <div class="prow__meta"><b>Rajesh Patel</b><small>Welder · ₹750/day</small></div>
+                <span class="pchip pchip--p">P</span>
+              </div>
+              <div class="prow">
+                <span class="pav" style="--h:140">SY</span>
+                <div class="prow__meta"><b>Suresh Yadav</b><small>Helper · ₹450/day</small></div>
+                <span class="pchip pchip--p">P</span>
+              </div>
+              <div class="prow">
+                <span class="pav" style="--h:280">MP</span>
+                <div class="prow__meta"><b>Mahesh P.</b><small>Machinist · ₹800/day</small></div>
+                <span class="pchip pchip--h">H</span>
+              </div>
+              <div class="prow">
+                <span class="pav" style="--h:8">RT</span>
+                <div class="prow__meta"><b>Ramesh Thakor</b><small>Helper · ₹420/day</small></div>
+                <span class="pchip pchip--a">A</span>
+              </div>
+            </div>
+          </div>
+          <!-- floating mini slip -->
+          <div class="mini-slip" id="mini-slip">
+            <div class="mini-slip__top"><span>🧾 Salary slip</span><span class="mono">Jun</span></div>
+            <div class="mini-slip__name">Rajesh Patel</div>
+            <div class="mini-slip__net"><span>NET PAY</span><b class="mono">₹18,600</b></div>
+            <div class="mini-slip__wa">📲 Sent on WhatsApp</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Marquee -->
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <span>WORKSHOPS</span><span>•</span><span>KIRANA</span><span>•</span><span>CONTRACTORS</span><span>•</span>
+          <span>RESTAURANTS</span><span>•</span><span>FACTORIES</span><span>•</span><span>GODOWNS</span><span>•</span>
+          <span>WORKSHOPS</span><span>•</span><span>KIRANA</span><span>•</span><span>CONTRACTORS</span><span>•</span>
+          <span>RESTAURANTS</span><span>•</span><span>FACTORIES</span><span>•</span><span>GODOWNS</span><span>•</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= PAIN STRIP ============================= -->
+    <section class="pains">
+      <div class="wrap">
+        <div class="pains__grid">
+          <div class="pain reveal">
+            <span class="pain__ico">📕</span>
+            <h3>“Register kho gaya?”</h3>
+            <p>Attendance registers get lost, torn, or soaked. Your money math shouldn't depend on a diary.</p>
+          </div>
+          <div class="pain reveal">
+            <span class="pain__ico">🧮</span>
+            <h3>“Month-end math errors?”</h3>
+            <p>Days × wage − advance + overtime, for 15 workers, by hand. One wrong number = an argument.</p>
+          </div>
+          <div class="pain reveal">
+            <span class="pain__ico">🤔</span>
+            <h3>“Advance kisko kitna diya?”</h3>
+            <p>You gave udhaar last week and now nobody remembers how much. StaffBook does.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= FEATURES ============================= -->
+    <section class="features" id="features">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <span class="sec-eyebrow">Everything in one app</span>
+          <h2 class="sec-title">Run your whole payroll from your phone</h2>
+        </div>
+        <div class="feat-grid">
+          <article class="feat-card reveal">
+            <span class="feat-card__ico">👆</span>
+            <h3>One-tap attendance</h3>
+            <p>Present, Absent or Half-day — one tap per worker. Mark all 16 in under a minute, standing at the gate.</p>
+          </article>
+          <article class="feat-card reveal">
+            <span class="feat-card__ico">💸</span>
+            <h3>Advance / udhaar tracking</h3>
+            <p>Log every advance with a note. Running balance per worker, auto-deducted at month-end. Never forget again.</p>
+          </article>
+          <article class="feat-card reveal">
+            <span class="feat-card__ico">🧮</span>
+            <h3>Auto salary calculation</h3>
+            <p>Daily wage × days present + overtime − advances. Every worker, computed the moment you open the tab.</p>
+          </article>
+          <article class="feat-card reveal">
+            <span class="feat-card__ico">📲</span>
+            <h3>WhatsApp salary slips</h3>
+            <p>A clean, professional slip for each worker — sent straight to their WhatsApp with one button.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= SLIP PREVIEW ============================= -->
+    <section class="slip-sec" id="slip">
+      <div class="wrap slip-sec__inner">
+        <div class="slip-sec__copy reveal">
+          <span class="sec-eyebrow sec-eyebrow--light">The month-end magic</span>
+          <h2 class="sec-title sec-title--light">A salary slip your worker actually understands</h2>
+          <p class="slip-sec__text">
+            Clear numbers. Days present, overtime, advances deducted, and a big bold
+            <strong>NET PAY</strong>. It looks professional, builds trust, and ends the
+            “sir hisaab galat hai” arguments — because the maths is right there.
+          </p>
+          <ul class="slip-sec__list">
+            <li>Auto-filled from the attendance you already marked</li>
+            <li>Advances deducted automatically</li>
+            <li>One tap to send on WhatsApp</li>
+          </ul>
+          <a class="btn btn--primary btn--pill btn--lg" href="app.html#salary">Generate one in the demo →</a>
+        </div>
+
+        <div class="slip-sec__visual reveal">
+          <div class="pslip">
+            <div class="pslip__top">
+              <div class="pslip__brand"><span>🧾</span>
+                <div><b>Shakti Engineering Works</b><small>Ahmedabad</small></div></div>
+              <span class="pslip__month mono">June 2026</span>
+            </div>
+            <div class="pslip__worker">
+              <span class="pav pav--lg" style="--h:24">RP</span>
+              <div><b>Rajesh Patel</b><small><span class="mono">WK-01</span> · Welder</small></div>
+            </div>
+            <div class="pslip__grid">
+              <div class="pcell"><small>Days present</small><b class="mono is-good">24</b></div>
+              <div class="pcell"><small>Days absent</small><b class="mono">2</b></div>
+              <div class="pcell"><small>Wage rate</small><b class="mono">₹750/day</b></div>
+              <div class="pcell"><small>Overtime</small><b class="mono">6h · ₹480</b></div>
+            </div>
+            <div class="pslip__lines">
+              <div class="pline"><span>Gross earnings</span><b class="mono">₹18,480</b></div>
+              <div class="pline"><span>Advances deducted</span><b class="mono is-due">− ₹2,000</b></div>
+            </div>
+            <div class="pslip__net"><span>NET PAY</span><b class="mono">₹16,480</b></div>
+          </div>
+          <p class="slip-caption">📲 This goes straight to your worker's WhatsApp</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= HOW IT WORKS ============================= -->
+    <section class="how" id="how">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <span class="sec-eyebrow">Dead simple</span>
+          <h2 class="sec-title">Three steps. That's the whole job.</h2>
+        </div>
+        <div class="steps" id="steps">
+          <div class="steps__line" aria-hidden="true"><span class="steps__line-fill" id="steps-fill"></span></div>
+          <div class="step reveal">
+            <div class="step__num mono">1</div>
+            <h3>Add your workers</h3>
+            <p>Name, phone, daily wage, role. Two minutes, once. Import your whole team.</p>
+          </div>
+          <div class="step reveal">
+            <div class="step__num mono">2</div>
+            <h3>Tap attendance daily</h3>
+            <p>Ten seconds every morning. P, A or H for each worker. Log advances as you give them.</p>
+          </div>
+          <div class="step reveal">
+            <div class="step__num mono">3</div>
+            <h3>Send slips on the 1st</h3>
+            <p>Open Salary. Everything's computed. Tap to send each slip on WhatsApp. Done.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= PRICING ============================= -->
+    <section class="pricing" id="pricing">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <span class="sec-eyebrow">Honest pricing</span>
+          <h2 class="sec-title">Cheaper than one hour of your accountant</h2>
+        </div>
+        <div class="price-grid">
+          <div class="price-card reveal">
+            <h3 class="price-card__name">Free</h3>
+            <div class="price-card__price"><span class="mono">₹0</span><small>/month</small></div>
+            <p class="price-card__for">For a small shop just starting out</p>
+            <ul class="price-card__list">
+              <li>Up to <strong>5 workers</strong></li>
+              <li>Attendance &amp; advances</li>
+              <li>Auto salary calculation</li>
+              <li>WhatsApp slips</li>
+            </ul>
+            <a class="btn btn--ghost btn--pill price-card__cta" href="app.html">Start free</a>
+          </div>
+
+          <div class="price-card price-card--featured reveal">
+            <span class="price-card__badge">Most popular</span>
+            <h3 class="price-card__name">Pro</h3>
+            <div class="price-card__price"><span class="mono">₹199</span><small>/month</small></div>
+            <p class="price-card__for">For a busy workshop or restaurant</p>
+            <ul class="price-card__list">
+              <li>Up to <strong>25 workers</strong></li>
+              <li>Everything in Free</li>
+              <li>Overtime &amp; half-day tracking</li>
+              <li>Attendance &amp; payout reports</li>
+              <li>Priority WhatsApp support</li>
+            </ul>
+            <a class="btn btn--primary btn--pill price-card__cta" href="app.html">Try Pro free</a>
+          </div>
+
+          <div class="price-card reveal">
+            <h3 class="price-card__name">Business</h3>
+            <div class="price-card__price"><span class="mono">₹399</span><small>/month</small></div>
+            <p class="price-card__for">For contractors with multiple sites</p>
+            <ul class="price-card__list">
+              <li><strong>Unlimited</strong> workers</li>
+              <li>Everything in Pro</li>
+              <li>Multiple sites / godowns</li>
+              <li>Export to Excel &amp; PDF</li>
+              <li>Multi-user access</li>
+            </ul>
+            <a class="btn btn--ghost btn--pill price-card__cta" href="app.html">Contact us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= FAQ ============================= -->
+    <section class="faq" id="faq">
+      <div class="wrap wrap--narrow">
+        <div class="sec-head reveal">
+          <span class="sec-eyebrow">Good questions</span>
+          <h2 class="sec-title">FAQ</h2>
+        </div>
+        <div class="acc">
+          <div class="acc__item reveal">
+            <button class="acc__q" aria-expanded="false">
+              <span>Does it work offline?</span><span class="acc__ico" aria-hidden="true">+</span>
+            </button>
+            <div class="acc__a"><p>Yes. Mark attendance even with no network — StaffBook saves it on your phone and syncs when you're back online. Perfect for basement godowns and remote sites.</p></div>
+          </div>
+          <div class="acc__item reveal">
+            <button class="acc__q" aria-expanded="false">
+              <span>Is it in Hindi / Gujarati?</span><span class="acc__ico" aria-hidden="true">+</span>
+            </button>
+            <div class="acc__a"><p>English and हिन्दी today, with Gujarati and Marathi rolling out. The interface uses big icons and one-tap actions, so it's usable even if reading isn't your strong suit.</p></div>
+          </div>
+          <div class="acc__item reveal">
+            <button class="acc__q" aria-expanded="false">
+              <span>What if I miss marking a day?</span><span class="acc__ico" aria-hidden="true">+</span>
+            </button>
+            <div class="acc__a"><p>No problem. Tap the date arrows to go back to any previous day and mark or fix attendance. Salary recalculates instantly, so past days are never locked out.</p></div>
+          </div>
+          <div class="acc__item reveal">
+            <button class="acc__q" aria-expanded="false">
+              <span>Is my data private?</span><span class="acc__ico" aria-hidden="true">+</span>
+            </button>
+            <div class="acc__a"><p>Your worker and salary data is yours alone — never sold, never shared. WhatsApp slips are sent from your own number, so workers see a message from you, not a stranger.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= FINAL CTA ============================= -->
+    <section class="cta-band">
+      <div class="wrap cta-band__inner reveal">
+        <h2>Your next month-end could take 3 minutes.</h2>
+        <p>Click into the live demo — real sample workshop, everything works.</p>
+        <a class="btn btn--primary btn--pill btn--lg" href="app.html">Try the live demo <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================= FOOTER ============================= -->
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <div class="footer__brand">
+        <a class="brand brand--light" href="index.html">
+          <span class="brand__mark" aria-hidden="true">🧾</span>
+          <span class="brand__word">Staff<span class="brand__accent">Book</span></span>
+        </a>
+        <p class="footer__tag">Attendance, advances &amp; WhatsApp salary slips for small businesses.</p>
+      </div>
+      <div class="footer__cols">
+        <div class="footer__col">
+          <h4>Product</h4>
+          <a href="#features">Features</a>
+          <a href="#how">How it works</a>
+          <a href="#pricing">Pricing</a>
+          <a href="app.html">Live demo</a>
+        </div>
+        <div class="footer__col">
+          <h4>Company</h4>
+          <a href="#faq">FAQ</a>
+          <a href="#">About</a>
+          <a href="#">Privacy</a>
+          <a href="#">Contact</a>
+        </div>
+        <div class="footer__col">
+          <h4>Connect</h4>
+          <a href="#" aria-label="Twitter / X">Twitter / X</a>
+          <a href="#" aria-label="LinkedIn">LinkedIn</a>
+          <a href="#" aria-label="Instagram">Instagram</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bar">
+      <span>© 2026 StaffBook. A portfolio concept.</span>
+      <span>A product by <a href="#" class="footer__credit">Henil Parekh</a></span>
+    </div>
+  </footer>
+
+  <!-- GSAP + ScrollTrigger (landing only) -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="js/landing.js"></script>
+</body>
+</html>
